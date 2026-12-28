@@ -1,0 +1,1197 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GEVIXA — Beyond Imagination.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b0be54c7e424dddf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#080B16',
+        'secondary-background': '#111827',
+        'primary-blue': '#3975F6',
+        'cyan': '#38BDF8',
+        'violet': '#8055F7',
+        'lavender': '#C084FC',
+        'white': '#FFFFFF',
+        'primary': '#0055D3',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#DAE2FF',
+        'secondary': '#6939DF',
+        'on-secondary': '#FFFFFF',
+        'secondary-soft': '#CEBDFF',
+        'tertiary': '#0080AD',
+        'on-tertiary': '#060606',
+        'tertiary-soft': '#7BD0FF',
+        'lavender-soft': '#DDB8FF',
+        'surface': '#080B16',
+        'on-surface': '#EFF0FF',
+        'surface-container-low': '#111827',
+        'surface-container': '#181B27',
+        'surface-container-high': '#2D303C',
+        'on-surface-variant': '#A8AABA',
+        'outline': '#434653',
+        'outline-variant': '#2C303D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Archivo"', 'sans-serif'],
+        'label': ['"Archivo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '600ms',
+        'aurora-drift': '18000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'aurora-drift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'aurora-drift': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Atmospheric Aurora Animations (transform & opacity only) */
+    @keyframes auroraFloatOne {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.55; }
+      50% { transform: translate3d(4%, -3%, 0) scale(1.08); opacity: 0.72; }
+    }
+    @keyframes auroraFloatTwo {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.45; }
+      50% { transform: translate3d(-5%, 4%, 0) scale(1.1); opacity: 0.62; }
+    }
+    @keyframes auroraFloatThree {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.35; }
+      50% { transform: translate3d(3%, 5%, 0) scale(1.06); opacity: 0.5; }
+    }
+    @keyframes gentlePulse {
+      0%, 100% { opacity: 0.5; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.04); }
+    }
+
+    .aurora-orb-1 {
+      background: radial-gradient(circle at center, rgba(57, 117, 246, 0.55) 0%, rgba(56, 189, 248, 0.22) 45%, transparent 72%);
+      animation: auroraFloatOne 18s ease-in-out infinite;
+    }
+    .aurora-orb-2 {
+      background: radial-gradient(circle at center, rgba(128, 85, 247, 0.52) 0%, rgba(192, 132, 252, 0.2) 48%, transparent 74%);
+      animation: auroraFloatTwo 22s ease-in-out infinite;
+    }
+    .aurora-orb-3 {
+      background: radial-gradient(circle at center, rgba(56, 189, 248, 0.35) 0%, rgba(57, 117, 246, 0.12) 50%, transparent 75%);
+      animation: auroraFloatThree 26s ease-in-out infinite;
+    }
+    .aurora-divider {
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.35) 25%, rgba(128, 85, 247, 0.45) 50%, rgba(192, 132, 252, 0.35) 75%, transparent 100%);
+    }
+    .card-aurora-ai {
+      background: radial-gradient(ellipse at 85% 15%, rgba(57, 117, 246, 0.22) 0%, rgba(56, 189, 248, 0.08) 45%, transparent 75%);
+    }
+    .card-aurora-studio {
+      background: radial-gradient(ellipse at 85% 15%, rgba(128, 85, 247, 0.22) 0%, rgba(192, 132, 252, 0.08) 45%, transparent 75%);
+    }
+    .card-aurora-upcoming {
+      background: radial-gradient(ellipse at 50% 0%, rgba(192, 132, 252, 0.12) 0%, rgba(57, 117, 246, 0.06) 50%, transparent 80%);
+    }
+
+    .reveal-section {
+      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-pending {
+      opacity: 1;
+      transform: translate3d(0, 10px, 0);
+    }
+    .reveal-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-orb-1, .aurora-orb-2, .aurora-orb-3 { animation: none; }
+      .reveal-pending { opacity: 1; transform: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/40 selection:text-on-surface overflow-x-hidden">
+  <div class="min-h-screen flex flex-col relative">
+
+    <!-- ========================================================= -->
+    <!-- 3. NAVIGATION BAR                                         -->
+    <!-- ========================================================= -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-state-change ease-state-change bg-surface/65 backdrop-blur-xl border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Left: GEVIXA Logo & Wordmark -->
+        <a href="#home" class="inline-flex items-center gap-3.5 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDu6nuXFkI9c2iJ4DyJ5MCdN_5kdD_Unl7-FW9DANvirf5qtbdRe5shDGCqlw3IiyRmObWWmJrcw__ZruIGdrz1Xhx1EdjZp7tms8caUh7C5ytOrBYAB1MDNDC0me0vDrMOAeFUbzcPbifaR0q4o-JXrxB4H5ptCmMWZqCA9UJlMtqAej8wvk7A7GXj2D8GPi9NweF6YtFraV31465YyjsjwddbrX1PdoruY6tdyV9DNz5q6_JpENE6cg" alt="GEVIXA logo" class="w-10 h-10 rounded-md object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="08ec311feaa934fe===../../uploads/gradient-g-star-app-icon-a9a24b.png">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-widest text-on-surface uppercase leading-none">GEVIXA</span>
+        </a>
+
+        <!-- Right: Desktop & Tablet Navigation Links + Aligned Primary Button -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex items-center gap-gutter-lg lg:gap-gutter-xl">
+            <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+            <a href="#explore" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Explore</a>
+            <a href="#vision" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Our Vision</a>
+            <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+            <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</a>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#explore" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 h-10 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+            <span data-design-text-token="label-lg">Explore Gevixa</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant backdrop-blur-md transition-colors duration-state-change hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Minimal Mobile Menu Drawer -->
+      <div id="mobile-menu-drawer" hidden class="md:hidden bg-surface-container-low/95 backdrop-blur-2xl border-b border-outline-variant px-page-margin py-gutter-lg">
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="mobile-nav-link font-label text-title-md text-on-surface py-2">Home</a>
+          <a href="#explore" class="mobile-nav-link font-label text-title-md text-on-surface-variant hover:text-on-surface py-2">Explore</a>
+          <a href="#vision" class="mobile-nav-link font-label text-title-md text-on-surface-variant hover:text-on-surface py-2">Our Vision</a>
+          <a href="#about" class="mobile-nav-link font-label text-title-md text-on-surface-variant hover:text-on-surface py-2">About</a>
+          <a href="#contact" class="mobile-nav-link font-label text-title-md text-on-surface-variant hover:text-on-surface py-2">Contact</a>
+          <div class="pt-2">
+            <a href="#explore" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg">
+              <span data-design-text-token="label-lg">Explore Gevixa</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ========================================================= -->
+      <!-- 4. HERO SECTION                                           -->
+      <!-- ========================================================= -->
+      <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-section-sm">
+        <!-- Animated Atmospheric Aurora Gradient Backdrop -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+          <div class="aurora-orb-1 absolute -top-24 left-1/4 w-[620px] h-[620px] rounded-full blur-3xl"></div>
+          <div class="aurora-orb-2 absolute top-1/4 -right-24 w-[580px] h-[580px] rounded-full blur-3xl"></div>
+          <div class="aurora-orb-3 absolute -bottom-32 left-1/3 w-[540px] h-[540px] rounded-full blur-3xl"></div>
+          <div class="absolute inset-0 bg-gradient-to-b from-surface/20 via-transparent to-surface"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-page-margin text-center flex flex-col items-center gap-5">
+          <!-- Supporting Brand Statement -->
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="inline-flex items-center justify-center rounded-full bg-surface-container-low/75 border border-outline-variant px-4 py-1.5 backdrop-blur-md text-label-sm text-tertiary-soft uppercase tracking-widest">
+            IMAGINE. INNOVATE. CREATE.
+          </span>
+
+          <!-- Prominent Parent Brand Name & Refined Main Heading -->
+          <div class="flex flex-col items-center gap-2">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface tracking-widest uppercase">
+              GEVIXA
+            </h1>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary-soft text-balance">
+              Beyond Imagination.
+            </p>
+          </div>
+
+          <!-- Readable Supporting Description -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+            The parent brand uniting technology, design and future-facing innovation under one connected ecosystem.
+          </p>
+
+          <!-- Aligned Hero CTAs (Matching Heights & Balanced Spacing) -->
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#explore" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-7 h-12 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+              <span data-design-text-token="label-lg">Explore Gevixa</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#vision" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant px-7 h-12 font-label text-label-lg backdrop-blur-md transition-colors duration-state-change ease-state-change hover:border-primary-blue hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+              <span data-design-text-token="label-lg">Discover Our Vision</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 5. EXPLORE THE GEVIXA ECOSYSTEM                           -->
+      <!-- ========================================================= -->
+      <section id="explore" class="relative py-section-lg reveal-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <!-- Section Header -->
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              One Vision. Multiple Possibilities.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Different technologies. Different possibilities. One connected ecosystem.
+            </p>
+          </div>
+
+          <!-- Primary Prominent Row: LIVE Divisions (GEVIXA AI & GEVIXA STUDIO) -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- GEVIXA AI (LIVE) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/90 border border-outline-variant p-8 md:p-10 backdrop-blur-xl flex flex-col justify-between gap-8 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-primary-blue group">
+              <div aria-hidden="true" class="card-aurora-ai pointer-events-none absolute inset-0"></div>
+
+              <div class="relative z-10 flex flex-col gap-6">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="w-12 h-12 rounded-md bg-primary/15 border border-primary-blue/40 flex items-center justify-center text-tertiary-soft">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">neurology</span>
+                  </span>
+
+                  <!-- COMPONENT: badge-status-live -->
+                  <span data-component-id="badge-status-live" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 rounded-full bg-primary/20 border border-primary-blue/40 px-3.5 py-1 text-primary-soft">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">LIVE</span>
+                  </span>
+                </div>
+
+                <!-- Abstract Visual Identity for GEVIXA AI -->
+                <div class="relative h-40 rounded-lg bg-surface/60 border border-outline-variant/80 overflow-hidden flex items-center justify-center p-6">
+                  <svg viewBox="0 0 360 120" class="w-full h-full" fill="none" aria-hidden="true">
+                    <circle cx="90" cy="60" r="38" stroke="#3975F6" stroke-opacity="0.35" stroke-width="1.2"></circle>
+                    <circle cx="180" cy="60" r="48" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"></circle>
+                    <circle cx="270" cy="60" r="38" stroke="#3975F6" stroke-opacity="0.35" stroke-width="1.2"></circle>
+                    <path d="M90 60 C130 22, 230 98, 270 60" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.7"></path>
+                    <path d="M90 60 C130 98, 230 22, 270 60" stroke="#3975F6" stroke-width="1.6" stroke-opacity="0.7"></path>
+                    <circle cx="180" cy="60" r="8" fill="#38BDF8"></circle>
+                    <circle cx="90" cy="60" r="4.5" fill="#3975F6"></circle>
+                    <circle cx="270" cy="60" r="4.5" fill="#3975F6"></circle>
+                  </svg>
+                </div>
+
+                <header class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">GEVIXA AI</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-tertiary-soft">Artificial Intelligence</p>
+                </header>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  An intelligent digital platform focused on AI-powered experiences, assistance, productivity and intelligent tools.
+                </p>
+              </div>
+
+              <footer class="relative z-10 pt-2">
+                <button type="button" data-division-trigger="ai" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 h-11 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa AI</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- GEVIXA STUDIO (LIVE) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/90 border border-outline-variant p-8 md:p-10 backdrop-blur-xl flex flex-col justify-between gap-8 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-violet group">
+              <div aria-hidden="true" class="card-aurora-studio pointer-events-none absolute inset-0"></div>
+
+              <div class="relative z-10 flex flex-col gap-6">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="w-12 h-12 rounded-md bg-secondary/20 border border-violet/40 flex items-center justify-center text-lavender-soft">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">design_services</span>
+                  </span>
+
+                  <!-- COMPONENT: badge-status-live -->
+                  <span data-component-id="badge-status-live" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 rounded-full bg-secondary/25 border border-violet/50 px-3.5 py-1 text-lavender-soft">
+                    <span class="w-1.5 h-1.5 rounded-full bg-lavender" aria-hidden="true"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">LIVE</span>
+                  </span>
+                </div>
+
+                <!-- Abstract Visual Identity for GEVIXA STUDIO -->
+                <div class="relative h-40 rounded-lg bg-surface/60 border border-outline-variant/80 overflow-hidden flex items-center justify-center p-6">
+                  <svg viewBox="0 0 360 120" class="w-full h-full" fill="none" aria-hidden="true">
+                    <rect x="64" y="22" width="110" height="76" rx="14" stroke="#8055F7" stroke-opacity="0.55" stroke-width="1.5"></rect>
+                    <rect x="130" y="14" width="110" height="92" rx="16" fill="#8055F7" fill-opacity="0.08" stroke="#C084FC" stroke-opacity="0.7" stroke-width="1.5"></rect>
+                    <rect x="196" y="30" width="100" height="60" rx="12" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4"></rect>
+                    <circle cx="185" cy="60" r="7" fill="#C084FC"></circle>
+                  </svg>
+                </div>
+
+                <header class="flex flex-col gap-1.5">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">GEVIXA STUDIO</h3>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-lavender-soft">Digital Experiences</p>
+                </header>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A creative technology division focused on website development, UI/UX design, digital products and modern online experiences.
+                </p>
+              </div>
+
+              <footer class="relative z-10 pt-2">
+                <button type="button" data-division-trigger="studio" class="inline-flex items-center justify-center gap-2 rounded-full bg-secondary text-on-secondary px-6 h-11 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa Studio</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <!-- New Connected Divisions Row: GEVIXA SYNC, GEVIXA SPACE, GEVIXA LEARN -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- GEVIXA SYNC -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/75 border border-outline-variant p-7 backdrop-blur-xl flex flex-col justify-between gap-6 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-cyan">
+              <div aria-hidden="true" class="card-aurora-ai pointer-events-none absolute inset-0 opacity-70"></div>
+              <div class="relative z-10 flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="w-10 h-10 rounded-md bg-primary/15 border border-primary-blue/40 flex items-center justify-center text-tertiary-soft">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">devices</span>
+                  </span>
+                  <span data-component-id="badge-status-upcoming" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">COMING SOON</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">GEVIXA SYNC</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary-soft">Everything Connected.</p>
+                </div>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Connects your phones, computers, and supported devices into one seamless ecosystem—from instant file transfer and clipboard sync to remote access.
+                </p>
+
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">File Transfer</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Cloud Sync</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Cross-device Control</span>
+                </div>
+              </div>
+
+              <footer class="relative z-10 pt-2">
+                <button type="button" data-division-trigger="sync" class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container text-on-surface border border-outline-variant px-5 h-10 font-label text-label-lg transition-colors duration-state-change hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa Sync</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- GEVIXA SPACE -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/75 border border-outline-variant p-7 backdrop-blur-xl flex flex-col justify-between gap-6 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-violet">
+              <div aria-hidden="true" class="card-aurora-studio pointer-events-none absolute inset-0 opacity-70"></div>
+              <div class="relative z-10 flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="w-10 h-10 rounded-md bg-secondary/20 border border-violet/40 flex items-center justify-center text-lavender-soft">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">workspaces</span>
+                  </span>
+                  <span data-component-id="badge-status-upcoming" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">COMING SOON</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">GEVIXA SPACE</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-lavender-soft">Your Entire Digital World. Organised.</p>
+                </div>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  One organised personal digital workspace bringing together projects, notes, tasks, documents, calendar, and visual whiteboards.
+                </p>
+
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Projects &amp; Tasks</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Whiteboard</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Collaboration</span>
+                </div>
+              </div>
+
+              <footer class="relative z-10 pt-2">
+                <button type="button" data-division-trigger="space" class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container text-on-surface border border-outline-variant px-5 h-10 font-label text-label-lg transition-colors duration-state-change hover:border-violet focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa Space</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- GEVIXA LEARN -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/75 border border-outline-variant p-7 backdrop-blur-xl flex flex-col justify-between gap-6 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-primary-blue">
+              <div aria-hidden="true" class="card-aurora-upcoming pointer-events-none absolute inset-0"></div>
+              <div class="relative z-10 flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="w-10 h-10 rounded-md bg-primary/15 border border-primary-blue/40 flex items-center justify-center text-primary-soft">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+                  </span>
+                  <span data-component-id="badge-status-upcoming" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">COMING SOON</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">GEVIXA LEARN</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary-soft">Learn Without Limits.</p>
+                </div>
+
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A modern digital learning ecosystem designed for interactive lessons, structured skill paths, and collaborative knowledge building.
+                </p>
+
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Interactive Lessons</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Skill Paths</span>
+                  <span data-design-text-token="label-sm" class="rounded-full bg-surface/60 border border-outline-variant px-2.5 py-1 text-label-sm text-on-surface-variant">Study Hub</span>
+                </div>
+              </div>
+
+              <footer class="relative z-10 pt-2">
+                <button type="button" data-division-trigger="learn" class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container text-on-surface border border-outline-variant px-5 h-10 font-label text-label-lg transition-colors duration-state-change hover:border-primary-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa Learn</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Secondary Subdued Row: GEVIXA RESEARCH & GEVIXA OS -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- GEVIXA RESEARCH (COMING SOON) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/55 border border-outline-variant/80 p-7 backdrop-blur-xl flex flex-col justify-between gap-5 transition-colors duration-state-change hover:border-outline">
+              <div aria-hidden="true" class="card-aurora-upcoming pointer-events-none absolute inset-0"></div>
+              <div class="relative z-10 flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="inline-flex items-center gap-2 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-md text-tertiary-soft" aria-hidden="true">science</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA RESEARCH</span>
+                  </span>
+
+                  <!-- COMPONENT: badge-status-upcoming -->
+                  <span data-component-id="badge-status-upcoming" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">COMING SOON</span>
+                  </span>
+                </div>
+
+                <p data-design-text-token="title-md" class="font-title text-title-md text-primary-soft">Research &amp; Innovation</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A research-focused division exploring emerging technologies, new ideas, experiments and future possibilities.
+                </p>
+              </div>
+              <footer class="relative z-10 pt-1">
+                <button type="button" data-division-trigger="research" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary-soft hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded-sm">
+                  <span data-design-text-token="label-lg">Explore Research</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- GEVIXA OS (COMING SOON) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full relative overflow-hidden rounded-xl bg-surface-container-low/55 border border-outline-variant/80 p-7 backdrop-blur-xl flex flex-col justify-between gap-5 transition-colors duration-state-change hover:border-outline">
+              <div aria-hidden="true" class="card-aurora-upcoming pointer-events-none absolute inset-0"></div>
+              <div class="relative z-10 flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="inline-flex items-center gap-2 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-md text-lavender-soft" aria-hidden="true">layers</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA OS</span>
+                  </span>
+
+                  <!-- COMPONENT: badge-status-upcoming -->
+                  <span data-component-id="badge-status-upcoming" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm uppercase tracking-wider">COMING SOON</span>
+                  </span>
+                </div>
+
+                <p data-design-text-token="title-md" class="font-title text-title-md text-lavender-soft">Operating System</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A future operating-system initiative focused on building a connected digital environment and bringing different GEVIXA products together.
+                </p>
+              </div>
+              <footer class="relative z-10 pt-1">
+                <button type="button" data-division-trigger="os" class="inline-flex items-center gap-1.5 font-label text-label-lg text-lavender-soft hover:text-on-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Explore Gevixa OS</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="max-w-7xl mx-auto px-page-margin"><div class="h-px aurora-divider"></div></div>
+
+      <!-- ========================================================= -->
+      <!-- 6. WHAT WE BELIEVE                                        -->
+      <!-- ========================================================= -->
+      <section id="vision" class="relative py-section-lg overflow-hidden reveal-section">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 flex items-center justify-center">
+          <div class="aurora-orb-2 w-[480px] h-[480px] rounded-full blur-3xl opacity-35"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-page-margin text-center flex flex-col items-center gap-gutter-lg">
+          <span data-design-text-token="label-sm" class="text-label-sm text-lavender-soft uppercase tracking-widest">
+            OUR PHILOSOPHY
+          </span>
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            Think Beyond. Build Beyond.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+            We believe the future belongs to those who imagine differently, challenge limitations and turn ambitious ideas into meaningful experiences.
+          </p>
+        </div>
+      </section>
+
+      <div class="max-w-7xl mx-auto px-page-margin"><div class="h-px aurora-divider"></div></div>
+
+      <!-- ========================================================= -->
+      <!-- 7. THE GEVIXA EXPERIENCE                                  -->
+      <!-- ========================================================= -->
+      <section id="about" class="relative py-section-lg reveal-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left: Editorial & Interactive Ecosystem Selector -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="text-label-sm text-tertiary-soft uppercase tracking-widest">
+                  THE GEVIXA EXPERIENCE
+                </span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                  Connected by one ecosystem.
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+                  Every division under Gevixa plays a distinct role—from live intelligence and digital craft today to the research and platform foundations of tomorrow.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-3" role="tablist" aria-label="Gevixa ecosystem connections">
+                <button type="button" role="tab" aria-selected="true" data-exp-node="ai" class="exp-tab text-left rounded-lg bg-surface-container border border-primary-blue/60 px-5 py-4 flex items-center justify-between gap-4 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA AI</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">AI creates intelligent experiences.</span>
+                  </div>
+                  <span class="material-symbols-outlined text-tertiary-soft" aria-hidden="true">neurology</span>
+                </button>
+
+                <button type="button" role="tab" aria-selected="false" data-exp-node="studio" class="exp-tab text-left rounded-lg bg-surface-container-low/60 border border-outline-variant px-5 py-4 flex items-center justify-between gap-4 transition-colors duration-state-change hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA STUDIO</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Studio creates digital experiences.</span>
+                  </div>
+                  <span class="material-symbols-outlined text-lavender-soft" aria-hidden="true">design_services</span>
+                </button>
+
+                <button type="button" role="tab" aria-selected="false" data-exp-node="research" class="exp-tab text-left rounded-lg bg-surface-container-low/60 border border-outline-variant px-5 py-4 flex items-center justify-between gap-4 transition-colors duration-state-change hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA RESEARCH</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Research explores future possibilities.</span>
+                  </div>
+                  <span class="material-symbols-outlined text-primary-soft" aria-hidden="true">science</span>
+                </button>
+
+                <button type="button" role="tab" aria-selected="false" data-exp-node="os" class="exp-tab text-left rounded-lg bg-surface-container-low/60 border border-outline-variant px-5 py-4 flex items-center justify-between gap-4 transition-colors duration-state-change hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <div class="flex flex-col gap-0.5">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">GEVIXA OS</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">OS represents a future platform vision.</span>
+                  </div>
+                  <span class="material-symbols-outlined text-secondary-soft" aria-hidden="true">layers</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Clean Connected Ecosystem Visual -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-xl bg-surface-container-low/80 border border-outline-variant p-8 md:p-10 backdrop-blur-xl overflow-hidden min-h-[380px] flex flex-col justify-between gap-6">
+                <div aria-hidden="true" class="aurora-orb-1 absolute -top-20 -right-20 w-72 h-72 rounded-full blur-3xl opacity-40"></div>
+
+                <div class="relative z-10 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase tracking-widest">ECOSYSTEM MAP</span>
+                  <span id="exp-status-pill" data-design-text-token="label-sm" class="rounded-full bg-primary/20 border border-primary-blue/40 px-3 py-1 text-label-sm text-primary-soft uppercase">LIVE DIVISION</span>
+                </div>
+
+                <!-- Minimal Connected Constellation SVG -->
+                <div class="relative z-10 flex items-center justify-center py-4">
+                  <svg viewBox="0 0 400 220" class="w-full max-w-md h-auto" fill="none" aria-hidden="true">
+                    <!-- Connection Lines from Parent Hub -->
+                    <line x1="200" y1="110" x2="76" y2="52" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"></line>
+                    <line x1="200" y1="110" x2="324" y2="52" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.5"></line>
+                    <line x1="200" y1="110" x2="76" y2="168" stroke="#3975F6" stroke-opacity="0.3" stroke-dasharray="4 4" stroke-width="1.5"></line>
+                    <line x1="200" y1="110" x2="324" y2="168" stroke="#8055F7" stroke-opacity="0.3" stroke-dasharray="4 4" stroke-width="1.5"></line>
+
+                    <!-- Center Parent Hub: GEVIXA -->
+                    <circle cx="200" cy="110" r="36" fill="#111827" stroke="#3975F6" stroke-width="1.8"></circle>
+                    <text x="200" y="114" text-anchor="middle" fill="#EFF0FF" font-family="Archivo, sans-serif" font-size="13" font-weight="700" letter-spacing="2">GEVIXA</text>
+
+                    <!-- Node: AI -->
+                    <circle id="svg-node-ai" cx="76" cy="52" r="24" fill="#181B27" stroke="#38BDF8" stroke-width="2"></circle>
+                    <text x="76" y="56" text-anchor="middle" fill="#EFF0FF" font-family="Archivo, sans-serif" font-size="11" font-weight="600">AI</text>
+
+                    <!-- Node: Studio -->
+                    <circle id="svg-node-studio" cx="324" cy="52" r="24" fill="#181B27" stroke="#C084FC" stroke-width="1.5"></circle>
+                    <text x="324" y="56" text-anchor="middle" fill="#EFF0FF" font-family="Archivo, sans-serif" font-size="11" font-weight="600">Studio</text>
+
+                    <!-- Node: Research -->
+                    <circle id="svg-node-research" cx="76" cy="168" r="24" fill="#111827" stroke="#434653" stroke-width="1.5"></circle>
+                    <text x="76" y="172" text-anchor="middle" fill="#A8AABA" font-family="Archivo, sans-serif" font-size="10" font-weight="600">Research</text>
+
+                    <!-- Node: OS -->
+                    <circle id="svg-node-os" cx="324" cy="168" r="24" fill="#111827" stroke="#434653" stroke-width="1.5"></circle>
+                    <text x="324" y="172" text-anchor="middle" fill="#A8AABA" font-family="Archivo, sans-serif" font-size="11" font-weight="600">OS</text>
+                  </svg>
+                </div>
+
+                <div class="relative z-10 border-t border-outline-variant/80 pt-4 flex flex-col gap-1">
+                  <h3 id="exp-detail-title" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">GEVIXA AI</h3>
+                  <p id="exp-detail-copy" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    AI creates intelligent experiences—bringing thoughtful automation and next-generation digital assistance into everyday workflows.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 8. COMING NEXT                                            -->
+      <!-- ========================================================= -->
+      <section class="relative py-section-sm reveal-section">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="relative overflow-hidden rounded-xl bg-surface-container-low/60 border border-outline-variant p-8 md:p-12 backdrop-blur-xl">
+            <div aria-hidden="true" class="pointer-events-none absolute -top-24 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-30 bg-violet/30"></div>
+            <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 right-1/4 w-96 h-96 rounded-full blur-3xl opacity-25 bg-primary-blue/30"></div>
+
+            <div class="relative z-10 flex flex-col gap-gutter-xl">
+              <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <span data-design-text-token="label-sm" class="text-label-sm text-lavender-soft uppercase tracking-widest">ON THE HORIZON</span>
+                  <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Coming Next</h2>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+                  Early initiatives quietly taking shape inside the Gevixa ecosystem.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <div class="rounded-lg bg-surface/50 border border-outline-variant/70 p-6 backdrop-blur-md flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Gevixa Research</h3>
+                    <span data-design-text-token="label-sm" class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-label-sm text-on-surface-variant uppercase">Coming Soon</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Exploring emerging technologies, experiments, and forward-looking concepts.
+                  </p>
+                </div>
+
+                <div class="rounded-lg bg-surface/50 border border-outline-variant/70 p-6 backdrop-blur-md flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Gevixa OS</h3>
+                    <span data-design-text-token="label-sm" class="rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-label-sm text-on-surface-variant uppercase">Coming Soon</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    A future operating-system initiative shaping a new way forward.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- 9. CONNECT WITH GEVIXA                                    -->
+      <!-- ========================================================= -->
+      <section id="contact" class="relative py-section-lg overflow-hidden reveal-section">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 flex items-center justify-center">
+          <div class="aurora-orb-1 w-[520px] h-[520px] rounded-full blur-3xl opacity-30"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-page-margin">
+          <div class="rounded-xl bg-surface-container-low/85 border border-outline-variant p-8 md:p-12 backdrop-blur-xl flex flex-col gap-gutter-xl">
+            <div class="text-center flex flex-col items-center gap-gutter-md">
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Have an idea? Let&#39;s create beyond.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+                Whether you&#39;re exploring possibilities, building something new or looking to collaborate, we&#39;d love to hear from you.
+              </p>
+            </div>
+
+            <form id="contact-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Name</span>
+                <input id="contact-name" type="text" required placeholder="Your name" class="w-full rounded bg-surface/70 border border-outline-variant px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-cyan focus:ring-1 focus:ring-cyan focus:outline-none transition-colors duration-state-change">
+              </label>
+
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-4 text-on-surface-variant text-title-md">mail</span>
+                  <input id="contact-email" type="email" required placeholder="you@domain.com" inputmode="email" class="w-full rounded bg-surface/70 border border-outline-variant pl-11 pr-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-cyan focus:ring-1 focus:ring-cyan focus:outline-none transition-colors duration-state-change">
+                </div>
+              </label>
+
+              <label class="md:col-span-2 flex flex-col gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Message</span>
+                <textarea id="contact-message" rows="3" required placeholder="Tell us what you&#39;re imagining or exploring..." class="w-full rounded bg-surface/70 border border-outline-variant px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-cyan focus:ring-1 focus:ring-cyan focus:outline-none transition-colors duration-state-change resize-none"></textarea>
+              </label>
+
+              <div class="md:col-span-2 flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                <p id="contact-feedback" role="status" class="text-body-md text-tertiary-soft hidden">
+                  Thank you — your message has been received by the Gevixa team.
+                </p>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="sm:ml-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-7 py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Connect with Gevixa</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- 10. FOOTER                                                -->
+    <!-- ========================================================= -->
+    <footer class="border-t border-outline-variant/80 bg-surface-container-low/40 py-14">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-10">
+        <div class="flex flex-col md:flex-row md:items-start justify-between gap-10">
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-3 max-w-xs">
+            <a href="#home" class="inline-flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDu6nuXFkI9c2iJ4DyJ5MCdN_5kdD_Unl7-FW9DANvirf5qtbdRe5shDGCqlw3IiyRmObWWmJrcw__ZruIGdrz1Xhx1EdjZp7tms8caUh7C5ytOrBYAB1MDNDC0me0vDrMOAeFUbzcPbifaR0q4o-JXrxB4H5ptCmMWZqCA9UJlMtqAej8wvk7A7GXj2D8GPi9NweF6YtFraV31465YyjsjwddbrX1PdoruY6tdyV9DNz5q6_JpENE6cg" alt="GEVIXA logo" class="w-8 h-8 rounded-md object-cover" data-stitch-original-src="08ec311feaa934fe===../../uploads/gradient-g-star-app-icon-a9a24b.png">
+              <span data-design-text-token="title-md" class="font-display text-title-md tracking-widest text-on-surface uppercase">GEVIXA</span>
+            </a>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Beyond Imagination.
+            </p>
+          </div>
+
+          <!-- Footer Links -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-10">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface uppercase tracking-wider">Explore</span>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa AI</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa Studio</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa Sync</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa Space</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa Learn</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa Research</a>
+              <a href="#explore" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Gevixa OS</a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface uppercase tracking-wider">Company</span>
+              <a href="#vision" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Our Vision</a>
+              <a href="#about" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">About</a>
+              <a href="#contact" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface uppercase tracking-wider">Connect</span>
+              <a href="#contact" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">X / Twitter</a>
+              <a href="#contact" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">LinkedIn</a>
+              <a href="#contact" class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-outline-variant/60 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            © 2026 GEVIXA. All rights reserved.
+          </p>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase tracking-widest">
+            IMAGINE. INNOVATE. CREATE.
+          </span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Division Preview Modal -->
+  <div id="division-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-page-margin bg-surface/80 backdrop-blur-md">
+    <div class="relative w-full max-w-xl max-h-[85vh] overflow-y-auto rounded-xl bg-surface-container-low border border-outline-variant p-7 sm:p-8 flex flex-col gap-5">
+      <div class="flex items-center justify-between gap-4">
+        <span id="modal-badge" class="inline-flex items-center gap-2 rounded-full bg-primary/20 border border-primary-blue/40 px-3 py-1 text-label-sm text-primary-soft uppercase">LIVE</span>
+        <button id="modal-close" type="button" aria-label="Close division preview" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <h3 id="modal-title" class="font-headline text-headline-md text-on-surface">GEVIXA AI</h3>
+        <p id="modal-tagline" class="font-title text-title-md text-tertiary-soft">Intelligence, reimagined.</p>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-on-surface-variant text-pretty">
+        Focused on artificial intelligence, intelligent tools, and next-generation digital assistance.
+      </p>
+      <div id="modal-features-wrap" class="hidden pt-3 border-t border-outline-variant/60 flex flex-col gap-3">
+        <p id="modal-features-label" class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Key Capabilities</p>
+        <ul id="modal-features" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></ul>
+      </div>
+      <div class="pt-2 flex items-center justify-end gap-3">
+        <a id="modal-cta" href="#contact" class="inline-flex items-center gap-2 rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:scale-[1.02] transition-transform duration-state-change">
+          <span>Connect with this division</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Navbar translucent blur on scroll
+      const navbar = document.getElementById('site-navbar');
+      function updateNavbar() {
+        if (window.scrollY > 24) {
+          navbar.classList.add('bg-surface/80', 'backdrop-blur-xl', 'border-outline-variant/80');
+          navbar.classList.remove('border-transparent');
+        } else {
+          navbar.classList.remove('bg-surface/80', 'backdrop-blur-xl', 'border-outline-variant/80');
+          navbar.classList.add('border-transparent');
+        }
+      }
+      window.addEventListener('scroll', updateNavbar, { passive: true });
+      updateNavbar();
+
+      // 2. Mobile Menu Toggle
+      const menuToggle = document.getElementById('mobile-menu-toggle');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setMenuOpen(open) {
+        if (open) {
+          menuDrawer.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+          menuIcon.textContent = 'close';
+        } else {
+          menuDrawer.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuIcon.textContent = 'menu';
+        }
+      }
+
+      if (menuToggle) {
+        menuToggle.addEventListener('click', function () {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          setMenuOpen(!isOpen);
+        });
+      }
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', function () { setMenuOpen(false); });
+      });
+
+      // 3. Interactive Experience Hub Tabs
+      const expData = {
+        ai: {
+          title: 'GEVIXA AI',
+          status: 'LIVE DIVISION',
+          copy: 'AI creates intelligent experiences—bringing thoughtful automation and next-generation digital assistance into everyday workflows.'
+        },
+        studio: {
+          title: 'GEVIXA STUDIO',
+          status: 'LIVE DIVISION',
+          copy: 'Studio creates digital experiences—turning ambitious ideas into expressive websites, interfaces, and digital products.'
+        },
+        research: {
+          title: 'GEVIXA RESEARCH',
+          status: 'COMING SOON',
+          copy: 'Research explores future possibilities—investigating emerging technologies, open experiments, and next-horizon concepts.'
+        },
+        os: {
+          title: 'GEVIXA OS',
+          status: 'COMING SOON',
+          copy: 'OS represents a future platform vision—an operating-system initiative designed to unify intelligent tools and human-centered computing.'
+        }
+      };
+
+      const expTabs = document.querySelectorAll('.exp-tab');
+      const expTitle = document.getElementById('exp-detail-title');
+      const expStatus = document.getElementById('exp-status-pill');
+      const expCopy = document.getElementById('exp-detail-copy');
+
+      expTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const key = tab.getAttribute('data-exp-node');
+          const data = expData[key];
+          if (!data) return;
+
+          expTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-surface-container', 'border-primary-blue/60');
+            t.classList.add('bg-surface-container-low/60', 'border-outline-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('bg-surface-container-low/60', 'border-outline-variant');
+          tab.classList.add('bg-surface-container', 'border-primary-blue/60');
+
+          expTitle.textContent = data.title;
+          expStatus.textContent = data.status;
+          expCopy.textContent = data.copy;
+
+          ['ai', 'studio', 'research', 'os'].forEach(function (id) {
+            const circle = document.getElementById('svg-node-' + id);
+            if (!circle) return;
+            if (id === key) {
+              circle.setAttribute('stroke', '#38BDF8');
+              circle.setAttribute('stroke-width', '2.5');
+            } else {
+              circle.setAttribute('stroke', id === 'ai' || id === 'studio' ? '#8055F7' : '#434653');
+              circle.setAttribute('stroke-width', '1.5');
+            }
+          });
+        });
+      });
+
+      // 4. Division Preview Modal (all 7 divisions)
+      const divisionDetails = {
+        ai: {
+          status: 'LIVE',
+          title: 'GEVIXA AI',
+          tagline: 'Intelligence, reimagined.',
+          body: 'An intelligent digital platform focused on AI-powered experiences, assistance, productivity and intelligent tools.',
+          featuresLabel: 'Core Focus',
+          features: [
+            { name: 'Intelligent Tools', desc: 'Smart capabilities built for everyday clarity and speed.' },
+            { name: 'Digital Assistance', desc: 'Responsive AI guidance that adapts to your intent.' },
+            { name: 'Productivity', desc: 'Streamlined workflows that reduce friction across tasks.' },
+            { name: 'AI Experiences', desc: 'Human-centered intelligence woven into modern interfaces.' }
+          ]
+        },
+        studio: {
+          status: 'LIVE',
+          title: 'GEVIXA STUDIO',
+          tagline: 'Ideas into digital experiences.',
+          body: 'A creative technology division focused on website development, UI/UX design, digital products and modern online experiences.',
+          featuresLabel: 'Core Focus',
+          features: [
+            { name: 'Website Development', desc: 'Fast, responsive web platforms engineered with precision.' },
+            { name: 'UI/UX Design', desc: 'Clean, expressive interfaces shaped around real users.' },
+            { name: 'Digital Products', desc: 'End-to-end product craft from concept to launch.' },
+            { name: 'Online Experiences', desc: 'Memorable interactive journeys with refined motion.' }
+          ]
+        },
+        sync: {
+          status: 'COMING SOON',
+          title: 'GEVIXA SYNC',
+          tagline: 'Everything Connected.',
+          body: 'GEVIXA SYNC aims to connect your digital devices into one seamless ecosystem so switching between devices feels effortless.',
+          featuresLabel: 'Planned Capabilities',
+          features: [
+            { name: 'File Transfer', desc: 'Transfer files between phones, computers and supported devices.' },
+            { name: 'Cloud Sync', desc: 'Keep files and documents synchronised across devices.' },
+            { name: 'Clipboard Sync', desc: 'Copy text on one device and paste on another.' },
+            { name: 'Notification Sync', desc: 'View phone notifications on your computer.' },
+            { name: 'Device Finder', desc: 'Help locate connected devices.' },
+            { name: 'Remote Access', desc: 'Access supported computers from other devices.' },
+            { name: 'Cross-device Control', desc: 'Use one keyboard and mouse across multiple devices.' },
+            { name: 'Backup & Restore', desc: 'Keep important data backed up and recoverable.' }
+          ]
+        },
+        space: {
+          status: 'COMING SOON',
+          title: 'GEVIXA SPACE',
+          tagline: 'Your Entire Digital World. Organised.',
+          body: 'GEVIXA SPACE aims to provide one organised environment where people can manage their digital work and everyday projects.',
+          featuresLabel: 'Planned Capabilities',
+          features: [
+            { name: 'Projects', desc: 'Create and manage projects.' },
+            { name: 'Notes', desc: 'Write, save and organise ideas.' },
+            { name: 'Documents', desc: 'Store and manage important files.' },
+            { name: 'Tasks', desc: 'Manage to-do lists and deadlines.' },
+            { name: 'Calendar', desc: 'Organise events and schedules.' },
+            { name: 'Collaboration', desc: 'Work together with other people.' },
+            { name: 'Digital Whiteboard', desc: 'Visually organise ideas and plans.' },
+            { name: 'Dashboard', desc: 'View projects, tasks and activities in one place.' },
+            { name: 'Templates', desc: 'Use ready-made layouts for different workflows.' }
+          ]
+        },
+        learn: {
+          status: 'COMING SOON',
+          title: 'GEVIXA LEARN',
+          tagline: 'Learn Without Limits.',
+          body: 'GEVIXA LEARN aims to create a modern digital learning ecosystem for interactive lessons, structured skill paths, and collaborative knowledge building.',
+          featuresLabel: 'Planned Capabilities',
+          features: [
+            { name: 'Interactive Lessons', desc: 'Engaging, hands-on modules built for clarity.' },
+            { name: 'Skill Paths', desc: 'Structured progressions to master new disciplines.' },
+            { name: 'Study Hub', desc: 'Centralised notes, resources, and learning milestones.' },
+            { name: 'Collaborative Learning', desc: 'Grow and explore concepts alongside peers.' }
+          ]
+        },
+        research: {
+          status: 'COMING SOON',
+          title: 'GEVIXA RESEARCH',
+          tagline: 'Exploring what\'s next.',
+          body: 'A research-focused division exploring emerging technologies, new ideas, experiments and future possibilities.',
+          featuresLabel: '',
+          features: []
+        },
+        os: {
+          status: 'COMING SOON',
+          title: 'GEVIXA OS',
+          tagline: 'A new way forward.',
+          body: 'A future operating-system initiative focused on building a connected digital environment and bringing different GEVIXA products together.',
+          featuresLabel: '',
+          features: []
+        }
+      };
+
+      const modal = document.getElementById('division-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalCta = document.getElementById('modal-cta');
+      const modalBadge = document.getElementById('modal-badge');
+      const modalTitle = document.getElementById('modal-title');
+      const modalTagline = document.getElementById('modal-tagline');
+      const modalBody = document.getElementById('modal-body');
+      const modalFeaturesWrap = document.getElementById('modal-features-wrap');
+      const modalFeaturesLabel = document.getElementById('modal-features-label');
+      const modalFeatures = document.getElementById('modal-features');
+
+      document.querySelectorAll('[data-division-trigger]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const key = btn.getAttribute('data-division-trigger');
+          const info = divisionDetails[key];
+          if (!info) return;
+
+          if (modalBadge) {
+            modalBadge.textContent = info.status;
+            if (info.status === 'LIVE') {
+              modalBadge.className = 'inline-flex items-center gap-2 rounded-full bg-primary/20 border border-primary-blue/40 px-3 py-1 text-label-sm text-primary-soft uppercase';
+            } else {
+              modalBadge.className = 'inline-flex items-center gap-2 rounded-full bg-surface-container border border-outline-variant px-3 py-1 text-label-sm text-on-surface-variant uppercase';
+            }
+          }
+
+          modalTitle.textContent = info.title;
+          modalTagline.textContent = info.tagline;
+          modalBody.textContent = info.body;
+
+          if (modalFeatures && modalFeaturesWrap) {
+            modalFeatures.innerHTML = '';
+            if (info.features && info.features.length > 0) {
+              if (modalFeaturesLabel) modalFeaturesLabel.textContent = info.featuresLabel || 'Capabilities';
+              info.features.forEach(function (feat) {
+                const li = document.createElement('li');
+                li.className = 'rounded-lg bg-surface-container/80 border border-outline-variant/70 px-3.5 py-2.5 flex flex-col gap-0.5';
+                const nameEl = document.createElement('span');
+                nameEl.className = 'font-label text-label-lg text-on-surface';
+                nameEl.textContent = feat.name;
+                const descEl = document.createElement('span');
+                descEl.className = 'font-body text-label-sm text-on-surface-variant';
+                descEl.textContent = feat.desc;
+                li.appendChild(nameEl);
+                li.appendChild(descEl);
+                modalFeatures.appendChild(li);
+              });
+              modalFeaturesWrap.classList.remove('hidden');
+            } else {
+              modalFeaturesWrap.classList.add('hidden');
+            }
+          }
+
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      function closeModal() {
+        modal.setAttribute('hidden', '');
+      }
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modalCta) modalCta.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !modal.hasAttribute('hidden')) closeModal();
+        });
+      }
+
+      // 5. Contact Form Feedback
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+
+      // 6. Scroll-Based Reveal Animations (with safe IntersectionObserver)
+      if ('IntersectionObserver' in window) {
+        const sections = document.querySelectorAll('.reveal-section');
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('reveal-pending');
+              entry.target.classList.add('reveal-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        sections.forEach(function (sec) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top > window.innerHeight * 0.95) {
+            sec.classList.add('reveal-pending');
+          }
+          observer.observe(sec);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
